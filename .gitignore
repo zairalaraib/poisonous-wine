@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+
+# Keystore — never commit signing keys
+*.jks
+*.keystore
+*.p12
+
+# Android build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+
+# Capacitor generated (can be regenerated with cap add android)
+# Keep android/ tracked so Play Console submission is easier

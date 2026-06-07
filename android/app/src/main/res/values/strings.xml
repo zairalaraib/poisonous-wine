@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ten Mice</string>
+    <string name="title_activity_main">Ten Mice</string>
+    <string name="package_name">com.starlabs.tenmice</string>
+    <string name="custom_url_scheme">com.starlabs.tenmice</string>
+</resources>

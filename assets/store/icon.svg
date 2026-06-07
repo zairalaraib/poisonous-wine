@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#30160a"/>
+  <!-- Wine bottle body -->
+  <rect x="206" y="180" width="100" height="220" rx="18" fill="#6b1229"/>
+  <!-- Bottle neck -->
+  <rect x="226" y="120" width="60" height="70" rx="10" fill="#6b1229"/>
+  <!-- Cork -->
+  <rect x="234" y="108" width="44" height="18" rx="6" fill="#c97421"/>
+  <!-- Wine shine -->
+  <rect x="218" y="200" width="14" height="120" rx="7" fill="#9f1239" opacity="0.5"/>
+  <!-- 10 dots representing mice -->
+  <g fill="#fdf6e3" opacity="0.85">
+    <circle cx="156" cy="340" r="10"/>
+    <circle cx="182" cy="360" r="10"/>
+    <circle cx="208" cy="370" r="10"/>
+    <circle cx="236" cy="375" r="10"/>
+    <circle cx="264" cy="375" r="10"/>
+    <circle cx="292" cy="370" r="10"/>
+    <circle cx="318" cy="360" r="10"/>
+    <circle cx="344" cy="340" r="10"/>
+    <circle cx="362" cy="315" r="10"/>
+    <circle cx="370" cy="288" r="10"/>
+  </g>
+  <!-- "10" label -->
+  <text x="256" y="460" font-family="Georgia,serif" font-size="48" font-weight="bold"
+        fill="#fdf6e3" text-anchor="middle">Ten Mice</text>
+</svg>
